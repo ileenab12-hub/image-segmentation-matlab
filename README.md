@@ -44,3 +44,17 @@ Image segmentation is the process of dividing an image into meaningful regions, 
 ## Input Image
 
 The project uses a hand X-ray image as its input to demonstrate different image segmentation and contrast enhancement techniques.
+
+
+## Results
+
+The script generates a visual comparison of:
+
+- Original grayscale image
+- Global thresholding
+- Otsu's thresholding
+- Adaptive thresholding
+- Histogram equalization
+- Otsu's thresholding after histogram equalization
+
+These outputs demonstrate how different segmentation and contrast enhancement methods affect a medical X-ray image.
