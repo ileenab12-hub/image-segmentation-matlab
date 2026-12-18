@@ -31,3 +31,16 @@ Image segmentation is the process of dividing an image into meaningful regions, 
 - Analyse grayscale image histograms.
 - Compare segmentation results.
 - Explore contrast enhancement techniques.
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open MATLAB.
+3. Make sure `img.jpg` and the `matlab` folder are in the current working directory.
+4. Run the script:
+
+   `image_segmentation.m`
+
+## Input Image
+
+The project uses a hand X-ray image as its input to demonstrate different image segmentation and contrast enhancement techniques.
